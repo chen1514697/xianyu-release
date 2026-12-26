@@ -1,0 +1,9 @@
+{
+    "version":  "1.1.0",
+    "notes":  "更新内容：\n· 软件内新增「检查更新 / 自动升级」：客户电脑上打开软件即可收到后续版本\n· 升级只替换程序文件，订单、卡密、授权数据全部保留\n· 升级失败自动回滚",
+    "url":  "https://github.com/chen1514697/xianyu-release/releases/download/v1.1.0/xianyu-client-1.1.0.zip",
+    "sha256":  "9d549f0ed6188f96b584ab1ba280010ae5f018fbb6bf427073dd6dea1e369817",
+    "size":  36653915,
+    "published_at":  "2026-12-26T21:16:17Z",
+    "force":  false
+}
